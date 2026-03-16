@@ -1,0 +1,13 @@
+.DS_Store
+.qoder/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+
+log/
+test/result/
